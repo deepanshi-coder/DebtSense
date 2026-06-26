@@ -1,0 +1,6 @@
+venv/
+requests/
+__pycache__/
+*.pyc
+*.csv
+*.pkl
